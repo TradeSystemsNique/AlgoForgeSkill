@@ -1,16 +1,7 @@
-"""
-api_request_example.py  TEMPLATE, not a script to run as-is.
-
-This shows the pattern for calling a Forgejo/Algo Forge endpoint once
-you've found it via swagger_client.py. Adapt the URL, method, and
-whether auth is needed to the actual endpoint you're calling  don't
-run this file literally, copy the relevant parts.
-
-Covers:
-  1. Testing whether an endpoint needs a token at all
-  2. Making an unauthenticated GET (most reads on public repos/users/orgs)
-  3. Making an authenticated call (writes, and a few admin-only reads)
-"""
+# Este script es una plantilla de como se podria consultar a la API
+# Integra funcinoes que envuelven la capa del requeset 
+# Para GET sin autenticacion
+# Y tambien a los que requieren AUTH (con el token, previamnte obtenido)
 
 #+------------------------------------------------------------------+
 #| Imports                                                          |
