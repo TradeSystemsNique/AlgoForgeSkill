@@ -1,5 +1,5 @@
 ---
-name: forgejo-algo-forge
+name: algo-forge-skill
 description: Use when working with MQL5 Algo Forge (forge.mql5.io) or any Forgejo/Gitea instance  querying repos, users, orgs, actions, pulls, issues, activity feeds, search. Activates on mentions of "algo forge", forge.mql5.io, or requests to explore/audit MQL5 Git repositories via API.
 ---
 
