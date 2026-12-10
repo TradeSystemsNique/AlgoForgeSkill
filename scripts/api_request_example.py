@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Nique_372 and Leo. MIT License
 # Este script es una plantilla de como se podria consultar a la API
 # Integra funcinoes que envuelven la capa del requeset 
 # Para GET sin autenticacion

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Nique_372 and Leo. MIT License
 # Herramienta CLI y Lib simple para facilitar las consultas y descargar
 # el swagger.json para la api de FORGEJO (usada en MQL5 Algo Forge)
 
